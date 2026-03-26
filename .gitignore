@@ -1,0 +1,14 @@
+.DS_Store
+.claude/
+*.MOV
+*.mov
+*.mp4
+__pycache__/
+annotations/
+annotations1/
+annotations2/
+crops/
+crops1/
+crops2/
+output_frames/
+*.pt

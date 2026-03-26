@@ -1,0 +1,10 @@
+anthropic>=0.40
+opencv-python>=4.8
+numpy>=1.24
+
+# Optional — only needed for --method lpips
+# lpips>=0.1.4
+# torch>=2.0
+
+# For screen_detector.py (YOLO-World open-vocabulary detection):
+# ultralytics>=8.1
